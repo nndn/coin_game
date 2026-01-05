@@ -17,6 +17,8 @@ net_reward = 0
 
 while not done: #this is game loop
 
+    print("Ji")
+
     #to check if done==1 i.e window closed
     for event in pygame.event.get():
         if event.type == pygame.QUIT:
